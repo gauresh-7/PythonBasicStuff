@@ -1,0 +1,7 @@
+sup =int(input("pick a temperature"))
+print(sup*1.8+32)
+sq= int(input("how long is the side of the square"))
+print(sq*4)
+base=int(input("whats the base"))
+height=int(input("whats the height"))
+print(base*height*0.5)

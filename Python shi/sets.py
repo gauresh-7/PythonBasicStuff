@@ -1,0 +1,6 @@
+file=open("foenum grave.txt","r+")
+contents=file.read()
+file.write("ts kinda corny")
+file.write("bru u nt shkspr")
+print(contents)
+print(file.readlines())
